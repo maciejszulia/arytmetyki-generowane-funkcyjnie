@@ -184,6 +184,8 @@ src/nna/figures.py     # 8 wykresów: matplotlib + seaborn
 tests/test_axioms.py   # aksjomaty + jawne wzory + przypadki brzegowe
 docs/paper.tex         # artykuł (PL) z wyprowadzeniami i tabelą
 matlab/nna_demo.m      # wersja MATLAB/Octave: modele + wykresy
+catalogue/             # katalog generatorów i ich klasyfikacja (dawne repo function-generated-arithmetics)
+p-addition/            # p-dodawanie (dawne repo nowe-dzialania-matematyczne)
 ```
 
 ## Literatura
